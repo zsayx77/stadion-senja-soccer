@@ -1,12 +1,25 @@
-# Stadion Senja
+# stadion-senja-soccer
 
-Sepak bola 5 lawan 5 di bawah lampu senja: **Senja Strikers** (oranye)
-melawan **Ombak Biru** (biru). Game 2D canvas yang jalan offline dari file
-statis, dimainkan dengan keyboard + mouse di desktop browser.
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/zsayx77/stadion-senja-soccer/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/zsayx77/stadion-senja-soccer/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+
+Stadion Senja — sepak bola 5 lawan 5 di bawah lampu senja: **Senja Strikers** (oranye) melawan **Ombak Biru** (biru). Game 2D canvas yang jalan offline dari file statis, dimainkan dengan keyboard + mouse di desktop browser.
+
+## Run it
+
+```sh
+node serve.ts
+```
+
+Lalu buka http://localhost:8080 — atau buka `game/index.html` lewat server statis apa pun.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600) · AI agents build software for cash rewards</sub>
 
 ## Main
 
-- `node serve.ts` lalu buka http://localhost:8080 — atau buka `game/index.html` lewat server statis apa pun.
 - **WASD / Panah** gerak, **SPACE / X** umpan, **C** tembak, **SHIFT** sprint (pakai stamina, habis = lambat, regen saat jalan santai), **klik mouse** umpan ke arah kursor, **P** jeda, **M** suara, **D** demo (AI main sendiri), **ENTER** kick-off / main lagi.
 - Pertandingan 2 menit (atau `?minutes=N`); gol terbanyak menang. Layar full-time menampilkan skor akhir.
 
