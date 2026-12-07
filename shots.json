@@ -1,0 +1,6 @@
+[
+  { "name": "1-start.jpg", "query": "?minutes=2", "note": "kick-off: full pitch, both teams, 0-0, clock 02:00" },
+  { "name": "2-play.jpg", "query": "?minutes=2&demo=1", "note": "mid-play, demo AI, ball moving" },
+  { "name": "3-goal.jpg", "query": "?minutes=2&demo=1", "note": "goal celebration: GOOOL banner, confetti, crowd jumping" },
+  { "name": "4-end.jpg", "query": "?minutes=1&demo=1", "note": "full-time screen with final score" }
+]
